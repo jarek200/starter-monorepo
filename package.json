@@ -33,16 +33,16 @@
   "license": "ISC",
   "description": "SST monorepo starter — SvelteKit web app (landing, login, dashboard), AppSync, Cognito",
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.9",
     "@pulumi/aws": "^7.55.0",
-    "@pulumi/pulumi": "^3.276.0",
-    "@types/node": "^24.19.2",
-    "@vitest/coverage-v8": "^4.1.12",
+    "@pulumi/pulumi": "^3.278.0",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
     "husky": "^9.1.7",
-    "lint-staged": "^16.4.0",
+    "lint-staged": "^17.6.2",
     "sst": "npm:@sst-community/sst@^4.25.0",
-    "turbo": "^2.11.11",
-    "vitest": "^4.1.12"
+    "turbo": "^2.11.13",
+    "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@10.20.0"
 }
